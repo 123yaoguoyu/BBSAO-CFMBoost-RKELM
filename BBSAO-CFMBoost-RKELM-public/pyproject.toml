@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bbsao-cfmboost-rkelm"
+version = "0.1.0"
+description = "Public core implementation of BBSAO-CFMBoost-RKELM for tabular damage-state classification."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Anonymous Authors"}]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "scikit-learn>=1.2",
+    "pandas>=1.5",
+    "openpyxl>=3.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
